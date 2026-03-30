@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width-device-width" initial-scale="1.0">
+        <title>Professional Modern Website</title>
+
+
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+        <header>
+      <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-globe"></i>
+            MyWebsite
+        </div>
+
+
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-house"></i>Home</a>
+            </li>
+
+            <li>
+                <a href="#" class="dropdown-btn">
+                    <i class="fa-solid fa-circle-info"></i>About Me
+                </a>
+
+                
+            </li>
+
+            <!--Service Dropdown-->
+
+            <li>
+            <a href="#" class="dropdown-btn"><i class="fa-solid fa-gear"></i>Skills</a>
+
+            <div class="dropdown">
+                <a href="#" class="dropdown-btn"><i class="fa-solid fa-code"></i>Web Development</a>
+                <a href="#" class="dropdown-btn"><i class="fa-solid fa-chart-line"></i>Data Analysis</a>
+                <a href="#" class="dropdown-btn"><i class="fa-solid fa-palette"></i>Forex Trading</a>
+            </div>
+
+            </li>
+
+
+            <li>
+                <a href="#"><i class="fa-solid fa-phone"></i>Contact Me</a>
+            </li>
+
+            </ul>
+
+
+        </header>
+
+              <!--Hero Section-->
+
+            <section class="hero">
+
+        <div class="hero-content">
+
+            <h1> <span>Ogbondayin Israel Praise</span></h1>
+
+            <p>
+                Israel Praise Ogbondayin is from the Family of The Ogbondayin's, He is the first born of the family.
+                He is a young and he is into different types of things.
+
+            </p>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="./NGOV9232.JPG">
+        </div>
+
+    </section>
+
+
+
+     <!-- PRODUCTS -->
+
+    <section class="products">
+
+        <h2>Family Tree</h2>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+
+                <img src="./NGOV9232.JPG">
+
+                <h3>Father</h3>
+
+                <p>Mr. Ogbondayin</p>
+
+                <button>Info >>></button>
+
+            </div>
+
+            <div class="product-card">
+
+                <img src="./NGOV9232.JPG">
+
+                <h3>Mother</h3>
+
+                <p>Mrs. Ogbondayin</p>
+
+                <button>Info >>></button>
+
+            </div>
+
+            <div class="product-card">
+
+                <img src="./NGOV9232.JPG">
+
+                <h3>Brother</h3>
+
+                <p>Treasure Ogbondayin</p>
+
+                <button>Info >>></button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <div>
+         <ul>
+            <li class="right"><img src="./NGOV9232.JPG"></li>
+
+
+            <li class="left"><img src="./NGOV9232.JPG"></li>
+         </ul>
+    </div>
+
+
+
+    <!--Footer-->
+        <footer id="contact">
+            <div class="footer-col">
+                <h3>Name</h3>
+                <p>Israel-Praise-Ogbondayin</p>
+            </div>
+            <div class="footer-col">
+                <h3>Links</h3>
+                 <a href="https://www.facebook.com/Israel-Ogbondayin/" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/Israel-Praise-Ogbondayin" target="_blank"><i class="fab fa-instagram"
+                    href=""></i></a>
+                <a href="https://x.com/Omatologytech" target="_blank"> <i class="fab fa-twitter" href=""></i></a>
+                <a href="https://www.linkedin.com/in/Israel-Ogbondayin/" target="_blank"><i
+                    class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <div class="footer-col">
+              <h3>Contact</h3>
+                <p>Email: israelogbondayin@gmail.com</p>
+                <p>Phone: +2348026946621</p>
+            </div>
+        </footer>
+
+
+
+            
+
+
+
+        
+
+
+      </nav>
+
+      <script>
+        /*===========
+        MOBILE MENU TOGGLE
+        ============*/
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", () => {
+
+            navLinks.classList.toggle("active");
+
+
+        });
+
+
+        /*===========
+        MOBILE DROPDOWN
+        ============*/
+
+        const dropdownBtn = document.querySelectorAll(".dropdown-btn");
+
+        dropdownBtns.forEach(btn => {
+            btn.addEventListener("click", function(e){
+
+                e.preventDefualt();
+
+                const dropdown = this.nextElementSibling;
+
+                dropdown.classList.toggle("show");
+            });
+        });
+
+
+
+
+      </script>
+
+    </body>
+
+</html>
